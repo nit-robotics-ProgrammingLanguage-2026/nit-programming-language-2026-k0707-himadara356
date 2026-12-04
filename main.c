@@ -19,7 +19,7 @@ int main(void)
 int is_prime(int x)
 {
     /* TODO: x が素数なら 1、そうでなければ 0 を返す */
-    int i c;
+    int i,c;
     for (i=2;x<i;++i)
         if(x%i==0)
         {
