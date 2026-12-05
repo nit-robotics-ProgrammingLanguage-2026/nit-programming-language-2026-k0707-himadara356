@@ -13,13 +13,17 @@ int main(void)
     if (n > 10000)
     {
      printf("NG");
+    
     }
+    if (n <= 10000)
+    {
     for (j=1;n>=j;++j)
         {
     s = is_prime(j);
             z +=s ;
         }
     printf("%d",z);
+    }
     return 0;
 }
 
